@@ -105,7 +105,7 @@ import { TimeZonePicker } from "./time-zone-picker";
 import { VoteSummary } from "./vote-summary";
 
 /** Inset as far from the right as from the top, so the button sits square in the field. */
-const fieldAddonClassName = "pr-1.5 has-[>button]:mr-0";
+const fieldAddonClassName = "pe-1.5 has-[>button]:me-0";
 const fieldIconButtonClassName = "text-muted-foreground";
 
 /**
@@ -1209,7 +1209,10 @@ export function AccessibleBallot({
       >
         <div>
           {lockup ?? (
-            <h1 className="text-balance font-semibold text-xl tracking-tight max-lg:hidden">
+            <h1
+              dir="auto"
+              className="text-balance font-semibold text-xl tracking-tight max-lg:hidden"
+            >
               {poll.title}
             </h1>
           )}
@@ -1294,7 +1297,7 @@ export function AccessibleBallot({
           "mx-auto flex w-full min-w-0 flex-col focus-visible:outline-2 focus-visible:outline-ring focus-visible:-outline-offset-2 lg:relative lg:min-h-0 lg:overflow-y-auto lg:overscroll-none lg:px-8",
           pauseScrollWhileResizingClassName,
           stepMoving && "lg:overflow-y-hidden",
-          "lg:col-start-2 lg:border-l",
+          "lg:col-start-2 lg:border-s",
           // On a phone the details sit above, and a rule across the screen
           // sets the options apart from them.
           !compactOnPhone &&
@@ -2105,7 +2108,7 @@ export function AccessibleBallot({
                   ) : null}
                   <div
                     className={cn(
-                      "flex flex-wrap gap-2 lg:ml-auto lg:flex-nowrap lg:items-center lg:justify-end",
+                      "flex flex-wrap gap-2 lg:ms-auto lg:flex-nowrap lg:items-center lg:justify-end",
                       onDetailsStep && "justify-end",
                     )}
                   >

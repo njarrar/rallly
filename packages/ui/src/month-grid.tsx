@@ -54,7 +54,9 @@ export function MonthGrid({
         Chevron: ({ orientation, className: chevronClassName }) => {
           const Icon =
             orientation === "left" ? ChevronLeftIcon : ChevronRightIcon;
-          return <Icon className={cn("size-4", chevronClassName)} />;
+          return (
+            <Icon className={cn("cn-rtl-flip size-4", chevronClassName)} />
+          );
         },
       }}
       className={cn("flex w-full flex-col", className)}

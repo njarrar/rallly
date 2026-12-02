@@ -41,7 +41,7 @@ export function PollFooter({
     <div className="flex flex-col items-center gap-4 py-3 text-center text-muted-foreground text-sm">
       <InstanceFooterLinks links={footerLinks} />
       {isAttributionHidden ? null : attributionAction ? (
-        <span className={cn(pillClassName, "gap-1.5 pr-2")}>
+        <span className={cn(pillClassName, "gap-1.5 pe-2")}>
           <PoweredByLink className="inline-flex h-full items-center gap-2" />
           {attributionAction}
         </span>

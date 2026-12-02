@@ -45,7 +45,7 @@ export function ConferencingProviderList({
           <p className="shrink-0 font-semibold text-sm">
             {conferencingProviderLabels[provider]}
           </p>
-          <div className="ml-auto flex min-w-0 items-center gap-x-2">
+          <div className="ms-auto flex min-w-0 items-center gap-x-2">
             {connection ? (
               <>
                 <p className="truncate text-muted-foreground text-sm">

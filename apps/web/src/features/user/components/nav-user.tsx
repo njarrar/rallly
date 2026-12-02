@@ -51,7 +51,7 @@ export function NavUser() {
         }
       >
         <OptimizedAvatarImage size="lg" src={user.image} name={user.name} />
-        <div className="flex-1 truncate text-left">
+        <div className="flex-1 truncate text-start">
           <div className="font-medium">{user.name}</div>
           <div className="mt-0.5 truncate font-normal text-muted-foreground text-xs">
             {user.email}

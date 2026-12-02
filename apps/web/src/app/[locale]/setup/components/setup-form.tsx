@@ -337,7 +337,7 @@ export function SetupForm({
                 <FormItem>
                   <FormLabel htmlFor="industry">
                     <Trans i18nKey="industry" defaults="Industry" />
-                    <span className="ml-1 font-normal text-muted-foreground">
+                    <span className="ms-1 font-normal text-muted-foreground">
                       <Trans i18nKey="optional" defaults="(optional)" />
                     </span>
                   </FormLabel>
@@ -363,7 +363,7 @@ export function SetupForm({
                 <FormItem>
                   <FormLabel htmlFor="jobTitle">
                     <Trans i18nKey="jobTitle" defaults="Your role" />
-                    <span className="ml-1 font-normal text-muted-foreground">
+                    <span className="ms-1 font-normal text-muted-foreground">
                       <Trans i18nKey="optional" defaults="(optional)" />
                     </span>
                   </FormLabel>

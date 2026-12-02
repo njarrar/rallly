@@ -60,7 +60,7 @@ export default async function Layout({
           <SidebarHeader>
             <div className="relative p-2">
               <SpaceDropdown spaces={dropdownSpaces} />
-              <div className="absolute top-2 right-2 flex items-center gap-1">
+              <div className="absolute end-2 top-2 flex items-center gap-1">
                 <CreateButton />
                 <SearchButton />
                 <NavUserAvatar />
@@ -108,7 +108,7 @@ export default async function Layout({
                     >
                       <LifeBuoyIcon />
                       <Trans i18nKey="support" defaults="Support" />
-                      <ArrowUpRightIcon className="ml-auto text-muted-foreground" />
+                      <ArrowUpRightIcon className="ms-auto text-muted-foreground" />
                     </SidebarMenuButton>
                   </SidebarMenuItem>
                 </SidebarMenu>

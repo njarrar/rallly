@@ -51,8 +51,9 @@ export function MarkdownDescription({
 }) {
   return (
     <div
+      dir="auto"
       className={cn(
-        "space-y-2 text-pretty text-foreground text-sm leading-relaxed [&_a]:text-link-inherit [&_a]:underline [&_a]:underline-offset-2 [&_ol]:list-decimal [&_ol]:pl-5 [&_ul]:list-disc [&_ul]:pl-5",
+        "space-y-2 text-pretty text-foreground text-sm leading-relaxed [&_a]:text-link-inherit [&_a]:underline [&_a]:underline-offset-2 [&_ol]:list-decimal [&_ol]:ps-5 [&_ul]:list-disc [&_ul]:ps-5",
         className,
       )}
     >

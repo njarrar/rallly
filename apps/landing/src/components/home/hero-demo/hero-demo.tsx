@@ -68,7 +68,7 @@ const CachedDemo = async ({
         {/* Inset from the window's right edge by a share of its width, so the
             gap between the two right edges scales with the layout and never
             closes. */}
-        <div className="absolute right-[4%] -bottom-12 w-[320px]">
+        <div className="absolute end-[4%] -bottom-12 w-[320px]">
           <TryItPrompt
             text={t("heroDemoTryIt", {
               ns: "home",

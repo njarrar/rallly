@@ -50,11 +50,12 @@ const Layout = ({ children }: React.PropsWithChildren) => {
             <BreadcrumbSeparator className="shrink-0" />
             <BreadcrumbItem className="min-w-0">
               {pathname === pollLink ? (
-                <BreadcrumbPage className="truncate">
+                <BreadcrumbPage dir="auto" className="truncate">
                   {poll.title}
                 </BreadcrumbPage>
               ) : (
                 <BreadcrumbLink
+                  dir="auto"
                   className="truncate"
                   render={<Link href={pollLink} />}
                 >

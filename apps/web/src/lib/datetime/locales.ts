@@ -52,7 +52,7 @@ export function getWeekStartFromLanguageTags({
   return undefined;
 }
 
-type Weekday = { day: number; label: string; short: string };
+type Weekday = { day: number; label: string; short: string; narrow: string };
 
 const weekdayCache = new Map<string, Weekday[]>();
 
@@ -72,6 +72,10 @@ export function getWeekdayNames(locale: string): Weekday[] {
       weekday: "short",
       timeZone: "UTC",
     });
+    const narrowFormatter = new Intl.DateTimeFormat(locale, {
+      weekday: "narrow",
+      timeZone: "UTC",
+    });
     const { weekStart } = getLocaleDefaults(locale);
     weekdays = Array.from({ length: 7 }, (_, index) => {
       const day = (weekStart + index) % 7;
@@ -80,6 +84,7 @@ export function getWeekdayNames(locale: string): Weekday[] {
         day,
         label: formatter.format(date),
         short: shortFormatter.format(date),
+        narrow: narrowFormatter.format(date),
       };
     });
     weekdayCache.set(locale, weekdays);

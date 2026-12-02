@@ -12,7 +12,7 @@ export function FooterPattern({ className }: { className?: string }) {
           // Fills the slot's full width and bleeds up into the footer's top
           // padding, where the mask fades it out just shy of the border. No
           // sideways bleed: that would widen the page.
-          "absolute -top-14 right-0 -bottom-10 left-0 -z-10",
+          "absolute start-0 end-0 -top-14 -bottom-10 -z-10",
           // Dots rather than ruled lines: far less ink for the same rhythm.
           "bg-[radial-gradient(--theme(--color-black/12%)_1px,transparent_1px)]",
           "bg-[size:24px_24px]",

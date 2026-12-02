@@ -91,7 +91,7 @@ export function PollParticipants({
 
 function ParticipantRow({ participant }: { participant: Participant }) {
   return (
-    <li className="col-span-full grid grid-cols-subgrid items-center gap-y-1 py-3 pr-3 pl-5">
+    <li className="col-span-full grid grid-cols-subgrid items-center gap-y-1 py-3 ps-5 pe-3">
       <OptimizedAvatarImage
         size="sm"
         name={participant.name}

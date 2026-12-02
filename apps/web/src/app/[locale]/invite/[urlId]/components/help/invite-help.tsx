@@ -82,10 +82,10 @@ export async function InviteHelp({ poll }: { poll: PollDetails }) {
               "Each option can be answered yes or no. With a keyboard or screen reader, use the arrow keys or Space to choose. With a mouse, select the row to change the answer:",
           }),
       extra: (
-        <table className="mt-4 w-full text-left text-sm">
+        <table className="mt-4 w-full text-start text-sm">
           <thead className="text-muted-foreground text-xs">
             <tr className="border-b">
-              <th scope="col" className="py-2 pr-4 font-medium">
+              <th scope="col" className="py-2 pe-4 font-medium">
                 {t("inviteHelpTableAnswer", { defaultValue: "Answer" })}
               </th>
               <th scope="col" className="py-2 font-medium">
@@ -98,7 +98,7 @@ export async function InviteHelp({ poll }: { poll: PollDetails }) {
               <tr key={type}>
                 <th
                   scope="row"
-                  className="whitespace-nowrap py-2.5 pr-4 font-medium"
+                  className="whitespace-nowrap py-2.5 pe-4 font-medium"
                 >
                   <span className="flex items-center gap-2">
                     <VoteIcon type={type} />

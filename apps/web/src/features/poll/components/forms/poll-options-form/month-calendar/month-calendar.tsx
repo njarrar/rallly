@@ -33,6 +33,7 @@ import { Trans, useTranslation } from "@/i18n/client";
 import { useDateTimeConfig } from "@/lib/datetime/client";
 import { Duration } from "@/lib/datetime/duration";
 import { formatDateParts } from "@/lib/datetime/format";
+import { getWeekdayNames } from "@/lib/datetime/locales";
 import {
   addMinutesToWallTime,
   wallTimeDiffInMinutes,
@@ -185,6 +186,20 @@ const MonthCalendar: React.FunctionComponent<DateTimePickerProps> = ({
     date,
   });
 
+  // Two letters tell most languages' day names apart, but every Arabic day
+  // name starts with the article "ال", so fall back to the narrow form when
+  // the two-letter labels repeat.
+  let weekdayLabels = datepicker.daysOfWeek.map((day) => day.substring(0, 2));
+  if (new Set(weekdayLabels).size < weekdayLabels.length) {
+    const weekdays = getWeekdayNames(locale);
+    weekdayLabels = datepicker.days
+      .slice(0, 7)
+      .map(
+        ({ date }) =>
+          weekdays.find(({ day }) => day === date.getDay())?.narrow ?? "",
+      );
+  }
+
   return (
     <div className="overflow-hidden">
       <div className="border-b">
@@ -214,7 +229,7 @@ const MonthCalendar: React.FunctionComponent<DateTimePickerProps> = ({
         </div>
       </div>
       <div className="md:flex">
-        <div className="shrink-0 border-b p-3 sm:p-4 md:w-[380px] md:border-r md:border-b-0">
+        <div className="shrink-0 border-b p-3 sm:p-4 md:w-[380px] md:border-e md:border-b-0">
           <div>
             <div className="flex w-full flex-col">
               <div className="mb-3 flex items-center justify-center space-x-4">
@@ -223,7 +238,7 @@ const MonthCalendar: React.FunctionComponent<DateTimePickerProps> = ({
                   size="icon"
                   onClick={datepicker.prev}
                 >
-                  <ChevronLeftIcon />
+                  <ChevronLeftIcon className="cn-rtl-flip" />
                 </Button>
                 <div className="grow text-center font-semibold tracking-tight">
                   {datepicker.label}
@@ -233,17 +248,17 @@ const MonthCalendar: React.FunctionComponent<DateTimePickerProps> = ({
                   size="icon"
                   onClick={datepicker.next}
                 >
-                  <ChevronRightIcon />
+                  <ChevronRightIcon className="cn-rtl-flip" />
                 </Button>
               </div>
               <div className="grid grid-cols-7">
-                {datepicker.daysOfWeek.map((dayOfWeek) => {
+                {datepicker.daysOfWeek.map((dayOfWeek, index) => {
                   return (
                     <div
                       key={dayOfWeek}
                       className="flex items-center justify-center pb-2 font-medium text-muted-foreground text-sm"
                     >
-                      {dayOfWeek.substring(0, 2)}
+                      {weekdayLabels[index]}
                     </div>
                   );
                 })}
@@ -255,7 +270,7 @@ const MonthCalendar: React.FunctionComponent<DateTimePickerProps> = ({
                       // biome-ignore lint/suspicious/noArrayIndexKey: Fix this later
                       key={i}
                       className={cn("h-11", {
-                        "border-r": (i + 1) % 7 !== 0,
+                        "border-e": (i + 1) % 7 !== 0,
                         "border-b": i < datepicker.days.length - 7,
                       })}
                     >

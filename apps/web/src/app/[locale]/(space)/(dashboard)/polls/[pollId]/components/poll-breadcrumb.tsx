@@ -40,7 +40,7 @@ export function PollBreadcrumb({
             className="flex items-center gap-x-2"
             render={<Link href="/polls" />}
           >
-            <ArrowLeftIcon aria-hidden="true" className="size-4" />
+            <ArrowLeftIcon aria-hidden="true" className="cn-rtl-flip size-4" />
             <Trans i18nKey="polls" defaults="Polls" />
           </BreadcrumbLink>
         </BreadcrumbItem>

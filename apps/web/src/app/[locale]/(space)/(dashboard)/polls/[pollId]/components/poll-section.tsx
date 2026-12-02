@@ -27,7 +27,7 @@ export function PollSectionHeader({
         <h2 id={id} className="min-w-0 font-medium text-base">
           {title}
           {count !== undefined ? (
-            <span className="ml-2 font-normal text-muted-foreground tabular-nums">
+            <span className="ms-2 font-normal text-muted-foreground tabular-nums">
               {count}
             </span>
           ) : null}

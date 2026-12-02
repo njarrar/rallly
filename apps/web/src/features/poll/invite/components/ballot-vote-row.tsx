@@ -26,7 +26,7 @@ const rowHoverClassName: Record<BallotVote | "none", string> = {
 
 /** Kept in the tree and at a real position, so direct activation still lands. */
 const radiosUntilKeyboardClassName =
-  "group-not-has-[input:focus-visible]:absolute group-not-has-[input:focus-visible]:right-0 group-not-has-[input:focus-visible]:bottom-0 group-not-has-[input:focus-visible]:gap-0 group-not-has-[input:focus-visible]:opacity-0";
+  "group-not-has-[input:focus-visible]:absolute group-not-has-[input:focus-visible]:end-0 group-not-has-[input:focus-visible]:bottom-0 group-not-has-[input:focus-visible]:gap-0 group-not-has-[input:focus-visible]:opacity-0";
 const radioUntilKeyboardClassName =
   "group-not-has-[input:focus-visible]:size-px group-not-has-[input:focus-visible]:overflow-hidden";
 
@@ -104,7 +104,7 @@ export const BallotVoteRow = React.memo(function BallotVoteRow({
         onVote(optionId, nextVote(vote, allowTentativeVotes), "row");
       }}
       className={cn(
-        "group relative isolate flex min-h-12.5 min-w-0 flex-wrap items-center gap-x-3 gap-y-2 overflow-hidden rounded-control-lg border bg-card py-1.5 pr-3.5 pl-3 lg:[@media(pointer:fine)]:min-h-10 lg:[@media(pointer:fine)]:py-0",
+        "group relative isolate flex min-h-12.5 min-w-0 flex-wrap items-center gap-x-3 gap-y-2 overflow-hidden rounded-control-lg border bg-card py-1.5 ps-3 pe-3.5 lg:[@media(pointer:fine)]:min-h-10 lg:[@media(pointer:fine)]:py-0",
         isPast
           ? "opacity-60"
           : [
@@ -121,7 +121,7 @@ export const BallotVoteRow = React.memo(function BallotVoteRow({
         <span
           aria-hidden="true"
           className={cn(
-            "absolute inset-y-0 left-0 -z-10 w-full origin-left transition-[transform,background-color] duration-200 motion-reduce:transition-none",
+            "absolute inset-y-0 start-0 -z-10 w-full origin-left transition-[transform,background-color] duration-200 motion-reduce:transition-none rtl:origin-right",
             vote === "yes"
               ? "bg-green-100 dark:bg-green-500/25"
               : vote === "ifNeedBe"

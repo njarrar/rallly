@@ -53,7 +53,7 @@ const PollOption: React.FunctionComponent<PollOptionProps> = ({
   return (
     <div
       className={cn(
-        "grid h-14 items-center px-2 text-left transition-[grid-template-columns] duration-300",
+        "grid h-14 items-center px-2 text-start transition-[grid-template-columns] duration-300",
         editable &&
           (allowTentativeVotes
             ? "grid-cols-[0rem_1fr_3.5rem_9.375rem]"

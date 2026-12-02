@@ -9,7 +9,7 @@ export function BallotTimeControls({
   return (
     <div className="flex items-center justify-between gap-x-4">
       {timeZone ? <div className="min-w-0">{timeZone}</div> : null}
-      <div className="ml-auto shrink-0">{timeFormat}</div>
+      <div className="ms-auto shrink-0">{timeFormat}</div>
     </div>
   );
 }

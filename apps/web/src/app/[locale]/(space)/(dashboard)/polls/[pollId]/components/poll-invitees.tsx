@@ -114,7 +114,7 @@ function InviteesSummary({
       <Button
         variant="ghost"
         size="icon-sm"
-        className="absolute top-3 right-3"
+        className="absolute end-3 top-3"
         aria-label={t("pollInviteesViewAll", {
           defaultValue: "View all invitees",
         })}
@@ -125,7 +125,7 @@ function InviteesSummary({
       <div>
         <p className="text-3xl tabular-nums">
           {responded}
-          <span className="ml-1 text-lg text-muted-foreground">
+          <span className="ms-1 text-lg text-muted-foreground">
             /{invites.length}
           </span>
         </p>
@@ -192,7 +192,7 @@ function AwaitingResponse({
           {shown.map((invite) => (
             <li
               key={invite.id}
-              className="flex items-center gap-3 py-2 pr-3 pl-5"
+              className="flex items-center gap-3 py-2 ps-5 pe-3"
             >
               <span className="min-w-0 flex-1 truncate text-sm">
                 {invite.email}

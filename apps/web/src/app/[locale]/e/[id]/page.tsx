@@ -115,7 +115,7 @@ export default async function EventPage({
       <div className="page-bg-gray-50 absolute inset-0 h-dvh overflow-auto md:h-dvh md:items-center md:justify-center md:p-5 dark:bg-gray-900">
         <SessionRefresher />
         {brandingColor ? <BrandStyle primaryColor={brandingColor} /> : null}
-        <header className="fixed top-0 right-0 left-0 z-10 flex justify-between p-4">
+        <header className="fixed start-0 end-0 top-0 z-10 flex justify-between p-4">
           <Link href="/">
             <LogoMarkGray className="size-8 text-muted-foreground" />
           </Link>

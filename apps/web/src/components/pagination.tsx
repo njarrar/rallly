@@ -67,7 +67,7 @@ export function Pagination({
           onClick={handlePreviousPage}
           disabled={currentPage === 1}
         >
-          <ChevronLeftIcon className="text-muted-foreground" />
+          <ChevronLeftIcon className="cn-rtl-flip text-muted-foreground" />
           <span className="sr-only">
             <Trans i18nKey="paginationPrevious" defaults="Previous" />
           </span>
@@ -91,7 +91,7 @@ export function Pagination({
           <span className="sr-only">
             <Trans i18nKey="paginationNext" defaults="Next" />
           </span>
-          <ChevronRightIcon className="text-muted-foreground" />
+          <ChevronRightIcon className="cn-rtl-flip text-muted-foreground" />
         </Button>
       </div>
     </div>

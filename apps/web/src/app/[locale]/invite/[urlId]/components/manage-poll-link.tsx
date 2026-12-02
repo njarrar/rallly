@@ -21,7 +21,7 @@ export function ManagePollLink({
 }) {
   return (
     <Link
-      className={cn(buttonVariants(), "mr-1")}
+      className={cn(buttonVariants(), "me-1")}
       href={loggedIn ? `/polls/${pollId}` : `/poll/${pollId}`}
       onClick={() => {
         posthog?.capture("poll_vote:manage_poll_link_click", {

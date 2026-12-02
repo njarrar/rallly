@@ -43,7 +43,7 @@ export default function Layout({ children }: { children?: React.ReactNode }) {
                       size: "icon",
                     })}
                   >
-                    <ArrowLeftIcon className="text-muted-foreground" />
+                    <ArrowLeftIcon className="cn-rtl-flip text-muted-foreground" />
                     <span className="sr-only">
                       <Trans i18nKey="back" defaults="Back" />
                     </span>

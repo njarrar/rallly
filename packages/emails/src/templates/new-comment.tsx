@@ -1,3 +1,4 @@
+import { getLocaleDirection } from "@rallly/languages";
 import { Head, Hr, Html, Img, Preview } from "@react-email/components";
 import { Trans } from "react-i18next/TransWithoutContext";
 
@@ -11,6 +12,7 @@ import {
   Container,
   Heading,
   Link,
+  quoteStyle,
   Section,
   Strong,
   Text,
@@ -49,7 +51,7 @@ async function NewCommentEmail({
       ? `${content.slice(0, PREVIEW_LENGTH)}…`
       : content;
   return (
-    <Html>
+    <Html lang={locale} dir={getLocaleDirection(locale)}>
       <Head />
       <Preview>{previewText}</Preview>
       <Body>
@@ -80,13 +82,10 @@ async function NewCommentEmail({
               values={{ authorName, title }}
             />
           </Text>
-          <Section
-            style={{
-              borderLeft: `3px solid ${borderColor}`,
-              paddingLeft: "16px",
-            }}
-          >
-            <Text style={{ margin: 0, whiteSpace: "pre-wrap" }}>{content}</Text>
+          <Section style={quoteStyle({ locale, color: borderColor })}>
+            <Text dir="auto" style={{ margin: 0, whiteSpace: "pre-wrap" }}>
+              {content}
+            </Text>
           </Section>
           <Text small light={true}>
             <Trans

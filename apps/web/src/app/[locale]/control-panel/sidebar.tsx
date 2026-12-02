@@ -30,7 +30,7 @@ export async function ControlPanelSidebar(
       <SidebarHeader>
         <SidebarMenu>
           <NavItem href="/">
-            <ArrowLeftIcon className="size-4" />
+            <ArrowLeftIcon className="cn-rtl-flip size-4" />
             <Trans i18nKey="back" defaults="Back" />
           </NavItem>
         </SidebarMenu>

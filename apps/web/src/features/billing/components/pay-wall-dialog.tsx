@@ -393,7 +393,7 @@ export function PayWallDialog({
                   htmlFor="annual-switch"
                   className="relative flex select-none items-start justify-between gap-4 overflow-hidden rounded-lg bg-gray-50 p-4 ring ring-button-outline ring-inset hover:bg-gray-100 dark:bg-gray-700/50 dark:hover:bg-gray-700"
                 >
-                  <BadgePercentIcon className="pointer-events-none absolute -top-5 right-16 size-24 opacity-5" />
+                  <BadgePercentIcon className="pointer-events-none absolute end-16 -top-5 size-24 opacity-5" />
 
                   <div className="flex-1">
                     <div className="text-sm">

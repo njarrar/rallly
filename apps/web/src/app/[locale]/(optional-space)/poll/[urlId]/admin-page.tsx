@@ -39,7 +39,7 @@ export function AdminPage({
       <VotingForm>
         <ResponsiveResults />
       </VotingForm>
-      <div className="fixed right-4 bottom-15 z-40 lg:right-6 lg:bottom-6">
+      <div className="fixed end-4 bottom-15 z-40 lg:end-6 lg:bottom-6">
         <CommentsSheet className="shadow-lg" />
       </div>
       <PollFooter

@@ -36,7 +36,7 @@ export function CompareTableHead({
   return (
     <th
       className={cn(
-        "w-1/5 px-4 py-4 text-left font-medium text-base text-gray-800",
+        "w-1/5 px-4 py-4 text-start font-medium text-base text-gray-800",
         className,
       )}
       {...props}
@@ -51,7 +51,10 @@ export function CompareTableFeature({
   return (
     <th
       scope="row"
-      className={cn("py-4 pr-4 text-left font-normal text-gray-600", className)}
+      className={cn(
+        "py-4 pe-4 text-start font-normal text-gray-600",
+        className,
+      )}
       {...props}
     />
   );
@@ -102,7 +105,7 @@ export function CompareTableSection({
         scope="colgroup"
         colSpan={3}
         className={cn(
-          "pt-8 pb-3 text-left font-medium text-base text-gray-800",
+          "pt-8 pb-3 text-start font-medium text-base text-gray-800",
           className,
         )}
         {...props}

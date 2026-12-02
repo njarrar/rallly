@@ -669,7 +669,7 @@ function PollActivityList({
             {/* The rail joining this event's icon to the next one */}
             <div
               aria-hidden
-              className="absolute top-9 bottom-1 left-4 w-px -translate-x-1/2 bg-border group-last:hidden"
+              className="absolute start-4 top-9 bottom-1 w-px -translate-x-1/2 bg-border group-last:hidden rtl:translate-x-1/2"
             />
             {avatar ?? (
               <div

@@ -1,5 +1,7 @@
 import { languages } from "./languages";
 
+export { getLocaleDirection, type LocaleDirection } from "./direction";
+
 export type SupportedLocale = keyof typeof languages;
 
 export const supportedLngs = Object.keys(languages);

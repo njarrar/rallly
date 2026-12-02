@@ -44,9 +44,9 @@ const sheetVariants = cva(
         top: "data-closed:slide-out-to-top data-open:slide-in-from-top inset-x-2 top-2",
         bottom:
           "data-closed:slide-out-to-bottom data-open:slide-in-from-bottom inset-x-2 bottom-2",
-        left: "data-closed:slide-out-to-left data-open:slide-in-from-left inset-y-2 left-2 w-[calc(100%-1rem)] sm:max-w-sm",
+        left: "data-closed:slide-out-to-left data-open:slide-in-from-left rtl:data-closed:slide-out-to-right rtl:data-open:slide-in-from-right inset-y-2 start-2 w-[calc(100%-1rem)] sm:max-w-sm",
         right:
-          "data-closed:slide-out-to-right data-open:slide-in-from-right inset-y-2 right-2 w-[calc(100%-1rem)] sm:max-w-sm",
+          "data-closed:slide-out-to-right data-open:slide-in-from-right rtl:data-closed:slide-out-to-left rtl:data-open:slide-in-from-left inset-y-2 end-2 w-[calc(100%-1rem)] sm:max-w-sm",
       },
     },
     defaultVariants: {
@@ -76,7 +76,7 @@ function SheetContent({
       >
         {children}
         {showCloseButton ? (
-          <SheetPrimitive.Close className="absolute top-4 right-4 rounded-xs opacity-70 ring-offset-background transition-opacity hover:opacity-100 focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none">
+          <SheetPrimitive.Close className="absolute end-4 top-4 rounded-xs opacity-70 ring-offset-background transition-opacity hover:opacity-100 focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none">
             <X className="h-4 w-4" />
             <span className="sr-only">Close</span>
           </SheetPrimitive.Close>
@@ -91,7 +91,7 @@ function SheetHeader({ className, ...props }: React.ComponentProps<"div">) {
     <div
       data-slot="sheet-header"
       className={cn(
-        "flex flex-col space-y-2 text-center sm:text-left",
+        "flex flex-col space-y-2 text-center sm:text-start",
         className,
       )}
       {...props}

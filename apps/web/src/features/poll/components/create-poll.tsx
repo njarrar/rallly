@@ -237,7 +237,7 @@ export const CreatePoll = ({
                 prefetch={false}
                 className={buttonVariants({ variant: "ghost" })}
               >
-                <ArrowLeftIcon className="size-4" />
+                <ArrowLeftIcon className="cn-rtl-flip size-4" />
                 <Trans i18nKey="back" defaults="Back" />
               </Link>
             )}
@@ -357,7 +357,7 @@ export const CreatePoll = ({
         <div className="pointer-events-none sticky bottom-0 z-20 flex justify-center pt-4 pb-6 lg:pb-16">
           <div
             className={cn(
-              "pointer-events-auto flex w-full items-center justify-between gap-x-4 rounded-dock border border-popover-border bg-popover py-2 pr-2 pl-5 transition-[max-width,box-shadow] duration-300",
+              "pointer-events-auto flex w-full items-center justify-between gap-x-4 rounded-dock border border-popover-border bg-popover py-2 ps-5 pe-2 transition-[max-width,box-shadow] duration-300",
               isDocked
                 ? "max-w-full shadow-none"
                 : "max-w-md shadow-2xl shadow-black/40",

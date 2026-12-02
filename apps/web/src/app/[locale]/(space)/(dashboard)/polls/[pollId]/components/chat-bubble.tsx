@@ -27,7 +27,7 @@ export function ChatBubble({ children }: { children: React.ReactNode }) {
   }, []);
 
   return (
-    <blockquote className="flex w-fit max-w-prose flex-col items-start gap-1 rounded-2xl rounded-tl-sm border border-primary/30 bg-primary/10 px-3 py-2 text-[color-mix(in_oklab,var(--color-primary)_30%,var(--color-foreground))] dark:border-primary/40 dark:bg-primary/20">
+    <blockquote className="flex w-fit max-w-prose flex-col items-start gap-1 rounded-2xl rounded-ss-sm border border-primary/30 bg-primary/10 px-3 py-2 text-[color-mix(in_oklab,var(--color-primary)_30%,var(--color-foreground))] dark:border-primary/40 dark:bg-primary/20">
       <p
         ref={ref}
         className={cn(

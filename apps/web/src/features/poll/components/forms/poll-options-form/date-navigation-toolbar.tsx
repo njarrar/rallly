@@ -30,7 +30,7 @@ const DateNavigationToolbar: React.FunctionComponent<
           type="button"
           onClick={onPrevious}
         >
-          <ChevronLeftIcon className="size-4" />
+          <ChevronLeftIcon className="cn-rtl-flip size-4" />
           <span className="sr-only">
             {t("previousWeek", {
               defaultValue: "Previous week",
@@ -38,7 +38,7 @@ const DateNavigationToolbar: React.FunctionComponent<
           </span>
         </Button>
         <Button variant="ghost" size="icon-sm" onClick={onNext}>
-          <ChevronRightIcon className="size-4" />
+          <ChevronRightIcon className="cn-rtl-flip size-4" />
           <span className="sr-only">
             {t("nextWeek", {
               defaultValue: "Next week",

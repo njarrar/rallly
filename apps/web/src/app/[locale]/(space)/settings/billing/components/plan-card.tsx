@@ -109,7 +109,7 @@ export function PlanCardFooter({
         // Inset rule rather than a full width border, so the footer reads as
         // part of the card rather than a separate band. mt-auto pins it to the
         // bottom when paired cards have unequal content heights.
-        "mx-4 mt-auto flex @sm:flex-row flex-col @sm:items-center gap-2 border-card-border border-t pt-3 pb-4 text-muted-foreground text-sm @sm:[&>*:last-child]:ml-auto",
+        "mx-4 mt-auto flex @sm:flex-row flex-col @sm:items-center gap-2 border-card-border border-t pt-3 pb-4 text-muted-foreground text-sm @sm:[&>*:last-child]:ms-auto",
         className,
       )}
       {...props}

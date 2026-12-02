@@ -1,3 +1,4 @@
+import { getLocaleDirection } from "@rallly/languages";
 import type {
   LinkProps,
   SectionProps,
@@ -156,6 +157,19 @@ export const SmallText = (props: TextProps) => {
     />
   );
 };
+
+// Email clients ignore logical properties such as border-inline-start, so the
+// quote bar is placed on the physical side that starts the line.
+export const quoteStyle = ({
+  locale,
+  color,
+}: {
+  locale: string;
+  color: string;
+}): React.CSSProperties =>
+  getLocaleDirection(locale) === "rtl"
+    ? { borderRight: `3px solid ${color}`, paddingRight: "16px" }
+    : { borderLeft: `3px solid ${color}`, paddingLeft: "16px" };
 
 export const Card = (props: SectionProps) => {
   return (

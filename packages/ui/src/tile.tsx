@@ -44,7 +44,7 @@ const TileDescription = React.forwardRef<
   <div
     ref={ref}
     className={cn(
-      "pointer-events-none absolute top-3 right-3 text-muted-foreground text-sm",
+      "pointer-events-none absolute end-3 top-3 text-muted-foreground text-sm",
       className,
     )}
     {...props}

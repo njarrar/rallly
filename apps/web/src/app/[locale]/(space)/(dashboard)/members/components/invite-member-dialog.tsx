@@ -276,7 +276,7 @@ export function InviteMemberForm({
           <FormMessage />
         </div>
         <DialogFooter>
-          <p className="self-center text-center text-muted-foreground text-sm sm:mr-auto sm:text-left">
+          <p className="self-center text-center text-muted-foreground text-sm sm:me-auto sm:text-start">
             <Trans
               i18nKey="seatsAvailable"
               defaults="{count, plural, =0 {No seats available} one {# seat available} other {# seats available}}"

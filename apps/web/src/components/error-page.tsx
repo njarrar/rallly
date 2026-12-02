@@ -81,7 +81,7 @@ export function ErrorPageLinkItem({
       <div className="flex-none self-center">
         <ChevronRightIcon
           aria-hidden="true"
-          className="size-4 text-muted-foreground"
+          className="cn-rtl-flip size-4 text-muted-foreground"
         />
       </div>
     </li>

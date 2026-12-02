@@ -131,7 +131,7 @@ export function SpaceDropdown({
                   <Badge
                     variant={space.tier === "pro" ? "secondary" : "default"}
                     size="sm"
-                    className={cn("ml-auto", {
+                    className={cn("ms-auto", {
                       "bg-foreground/10 dark:bg-foreground/10":
                         space.tier !== "pro",
                     })}

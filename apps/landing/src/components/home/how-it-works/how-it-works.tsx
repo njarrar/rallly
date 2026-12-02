@@ -109,7 +109,7 @@ export const HowItWorks = async ({ locale }: { locale: string }) => {
             i18nKey="howItWorksLearnMore"
             defaults="Learn more"
           />
-          <ArrowRightIcon className="size-4" />
+          <ArrowRightIcon className="cn-rtl-flip size-4" />
         </a>
       </SectionHeading>
       <SectionContent>

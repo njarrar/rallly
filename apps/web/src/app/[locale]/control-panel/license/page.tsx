@@ -80,7 +80,7 @@ export default async function LicensePage() {
                         {license.type}
                       </span>
                       {license.seats ? (
-                        <span className="ml-2 text-muted-foreground">
+                        <span className="ms-2 text-muted-foreground">
                           (
                           <Trans
                             i18nKey="seatCount"

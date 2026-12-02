@@ -11,7 +11,7 @@ import { PageScrollFrame } from "./page-scroll-frame";
 // Opens the sidebar on small screens, at the trailing edge of the page title.
 function MobileMenuButton() {
   return (
-    <SidebarTrigger className="ml-auto size-9 shrink-0 md:hidden">
+    <SidebarTrigger className="ms-auto size-9 shrink-0 md:hidden">
       <MenuIcon className="size-5" />
     </SidebarTrigger>
   );
@@ -89,6 +89,7 @@ export function PageTitle({
     <div className={cn("flex min-h-9 items-center gap-2 px-4", className)}>
       <h1
         id={id}
+        dir="auto"
         className="min-w-0 truncate font-semibold text-foreground text-xl tracking-tight md:text-2xl"
       >
         {children}
@@ -96,7 +97,7 @@ export function PageTitle({
       {badge}
       {/* One trailing group, so the actions and the menu button share the
           free space instead of each pushing itself right */}
-      <div className="ml-auto flex shrink-0 items-center gap-2">
+      <div className="ms-auto flex shrink-0 items-center gap-2">
         {actions}
         {showMenuButton ? <MobileMenuButton /> : null}
       </div>
@@ -175,7 +176,7 @@ export function PageActions({
   className,
 }: React.PropsWithChildren<{ className?: string }>) {
   return (
-    <div className={cn("ml-auto flex shrink-0 items-center gap-2", className)}>
+    <div className={cn("ms-auto flex shrink-0 items-center gap-2", className)}>
       {children}
     </div>
   );

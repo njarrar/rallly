@@ -284,7 +284,7 @@ export function LoginWithEmailForm({
                 <div className="flex items-center justify-between">
                   <FormLabel>
                     <Trans i18nKey="password" defaults="Password" />
-                    <span className="ml-1 text-muted-foreground text-xs">
+                    <span className="ms-1 text-muted-foreground text-xs">
                       <Trans i18nKey="optionalLabel" defaults="(Optional)" />
                     </span>
                   </FormLabel>

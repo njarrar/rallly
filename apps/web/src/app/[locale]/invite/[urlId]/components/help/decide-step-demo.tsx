@@ -79,7 +79,7 @@ export function DecideStepDemo({ playback }: { playback: Playback }) {
         ))}
       </DemoScreen>
       <m.div
-        className="ml-auto flex w-fit items-center gap-2 rounded-lg border bg-card px-2.5 py-2 shadow-sm"
+        className="ms-auto flex w-fit items-center gap-2 rounded-lg border bg-card px-2.5 py-2 shadow-sm"
         initial={false}
         animate={
           on

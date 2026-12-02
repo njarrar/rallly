@@ -31,7 +31,7 @@ const columns = [
     header: () => <Trans i18nKey="eventsListTime" defaults="Time" />,
     meta: {
       className:
-        "justify-end whitespace-nowrap text-right text-muted-foreground text-sm tabular-nums",
+        "justify-end whitespace-nowrap text-end text-muted-foreground text-sm tabular-nums",
     },
     cell: ({ row }) => (
       <EventTimeRange

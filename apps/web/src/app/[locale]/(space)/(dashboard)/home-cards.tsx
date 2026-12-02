@@ -88,7 +88,7 @@ export async function HomeCards({
               i18nKey="homeViewPolls"
               defaults="View polls"
             />
-            <ArrowRightIcon data-icon="inline-end" />
+            <ArrowRightIcon data-icon="inline-end" className="cn-rtl-flip" />
           </Link>
         ) : null,
     },

@@ -204,7 +204,7 @@ function NewCommentForm({ onSubmitted }: { onSubmitted: () => void }) {
               defaults="Visible to everyone"
             />
           </InputGroupText>
-          <div className="ml-auto flex items-center gap-2">
+          <div className="ms-auto flex items-center gap-2">
             <MaxCharLength
               length={contentLength}
               maxLength={MAX_COMMENT_LENGTH}
@@ -334,7 +334,7 @@ function CommentsSheetInner({ className }: { className?: string }) {
                                     // spans into the row, which would re-target
                                     // space-x-2's not-last-child margin and
                                     // shift an in-flow trigger while open.
-                                    className="absolute top-1/2 right-0 -translate-y-1/2 text-muted-foreground"
+                                    className="absolute end-0 top-1/2 -translate-y-1/2 text-muted-foreground"
                                     aria-label={t("moreOptions", {
                                       defaultValue: "More options",
                                     })}
@@ -370,10 +370,10 @@ function CommentsSheetInner({ className }: { className?: string }) {
                             </DropdownMenu>
                           )}
                         </div>
-                        <div className="w-fit whitespace-pre-wrap pl-8 text-foreground text-sm leading-relaxed">
+                        <div className="w-fit whitespace-pre-wrap ps-8 text-foreground text-sm leading-relaxed">
                           <TruncatedLinkify>{comment.content}</TruncatedLinkify>
                         </div>
-                        <div className="mt-2 pl-8 text-muted-foreground text-xs dark:text-muted-foreground/75">
+                        <div className="mt-2 ps-8 text-muted-foreground text-xs dark:text-muted-foreground/75">
                           <RelativeTime value={comment.createdAt} />
                         </div>
                       </div>

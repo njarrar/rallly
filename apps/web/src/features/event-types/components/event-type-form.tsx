@@ -209,14 +209,14 @@ export function EventTypeFormFields({
                     type="number"
                     min={1}
                     step={1}
-                    className="pr-10"
+                    className="pe-10"
                     {...field}
                     onChange={(event) => {
                       const value = event.target.value;
                       field.onChange(value === "" ? "" : Number(value));
                     }}
                   />
-                  <span className="pointer-events-none absolute inset-y-0 right-2.5 flex items-center text-muted-foreground text-sm">
+                  <span className="pointer-events-none absolute inset-y-0 end-2.5 flex items-center text-muted-foreground text-sm">
                     <Trans i18nKey="minutesAbbreviation" defaults="min" />
                   </span>
                 </div>

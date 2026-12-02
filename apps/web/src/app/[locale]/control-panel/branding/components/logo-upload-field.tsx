@@ -87,14 +87,14 @@ export function LogoUploadField({
               <div
                 aria-hidden="true"
                 className={cn(
-                  "absolute -inset-y-[100vh] left-0 border-l border-dashed",
+                  "absolute -inset-y-[100vh] start-0 border-s border-dashed",
                   previewVariants[logoType].line,
                 )}
               />
               <div
                 aria-hidden="true"
                 className={cn(
-                  "absolute -inset-y-[100vh] right-0 border-l border-dashed",
+                  "absolute -inset-y-[100vh] end-0 border-s border-dashed",
                   previewVariants[logoType].line,
                 )}
               />
@@ -110,7 +110,7 @@ export function LogoUploadField({
               <span
                 aria-hidden="true"
                 className={cn(
-                  "absolute top-1/2 left-full ml-1.5 -translate-y-1/2 text-[10px] tabular-nums",
+                  "absolute start-full top-1/2 ms-1.5 -translate-y-1/2 text-[10px] tabular-nums",
                   previewVariants[logoType].label,
                 )}
               >

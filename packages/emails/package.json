@@ -16,6 +16,7 @@
   "dependencies": {
     "@aws-sdk/client-sesv2": "^3.1155.0",
     "@aws-sdk/credential-provider-node": "^3.972.88",
+    "@rallly/languages": "workspace:*",
     "@rallly/logger": "workspace:*",
     "@rallly/utils": "workspace:*",
     "@react-email/components": "^1.0.12",

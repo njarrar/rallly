@@ -59,7 +59,7 @@ export function LegalPageIndex({
       <p id="legal-page-index-label" className="text-gray-500 text-sm">
         Contents
       </p>
-      <ul className="mt-2 border-gray-200 border-l">
+      <ul className="mt-2 border-gray-200 border-s">
         {items.map((item) => {
           const isActive = item.id === activeId;
           return (
@@ -68,7 +68,7 @@ export function LegalPageIndex({
                 href={`#${item.id}`}
                 aria-current={isActive ? "location" : undefined}
                 className={cn(
-                  "-ml-px block border-l py-1 pl-3 text-sm transition-colors",
+                  "-ms-px block border-s py-1 ps-3 text-sm transition-colors",
                   isActive
                     ? "border-gray-800 text-gray-800"
                     : "border-transparent text-gray-500 hover:text-gray-800",

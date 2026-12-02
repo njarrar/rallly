@@ -354,7 +354,7 @@ export function HeroBackdrop({
     <div
       ref={frameRef}
       aria-hidden="true"
-      className="pointer-events-none absolute top-[calc(-1*(var(--site-header-height,61px)+1rem))] right-[calc(50%-50vw)] -z-10 hidden h-[680px] w-[min(1000px,75vw)] md:block"
+      className="pointer-events-none absolute end-[calc(50%-50vw)] top-[calc(-1*(var(--site-header-height,61px)+1rem))] -z-10 hidden h-[680px] w-[min(1000px,75vw)] md:block"
       style={{
         maskImage: [
           "linear-gradient(220deg, black 35%, transparent 72%)",

@@ -40,9 +40,9 @@ export type TimeFieldProps = Pick<
 function TimeField({ className, ...props }: TimeFieldProps) {
   return (
     <TimeFieldPrimitive {...props}>
-      {/* pr-2 balances the group's pr-1, which is sized for the date picker's
+      {/* pe-2 balances the group's pe-1, which is sized for the date picker's
           trailing button; the left inset stays shared so both fields line up. */}
-      <DateInput className={cn(fieldGroupClassName, "pr-2", className)}>
+      <DateInput className={cn(fieldGroupClassName, "pe-2", className)}>
         {(segment) => (
           <DateSegment
             segment={segment}

@@ -346,6 +346,13 @@
   }
 }
 
+/* Mirrors a directional icon (back, next, chevrons) in right-to-left pages. */
+@utility cn-rtl-flip {
+  &:where([dir="rtl"], [dir="rtl"] *) {
+    scale: -1 1;
+  }
+}
+
 @utility text-link {
   @apply text-primary rounded-md font-medium outline-hidden hover:underline focus:outline-hidden focus-visible:ring-2 focus-visible:ring-offset-1;
 }

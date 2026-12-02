@@ -1,3 +1,4 @@
+import { getLocaleDirection } from "@rallly/languages";
 import { Head, Hr, Html, Img, Preview } from "@react-email/components";
 import { Trans } from "react-i18next/TransWithoutContext";
 
@@ -30,7 +31,7 @@ async function ResetPasswordEmail({
 }: ResetPasswordEmailProps) {
   const { t, i18n } = await createEmailI18n(locale);
   return (
-    <Html>
+    <Html lang={locale} dir={getLocaleDirection(locale)}>
       <Head />
       <Preview>
         {t("resetPassword_preview", {

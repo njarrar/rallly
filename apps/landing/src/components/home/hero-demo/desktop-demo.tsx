@@ -63,7 +63,7 @@ export const DesktopDemo = ({
       <div className="bg-gray-100 p-4 sm:p-6">
         {/* Pinned to the grid width (235px + 8 × 84px) so a long description
             wraps instead of stretching the card past the table. */}
-        <div className="mx-auto w-[907px] space-y-3 text-left">
+        <div className="mx-auto w-[907px] space-y-3 text-start">
           <div className="overflow-hidden rounded-xl border border-gray-200/60 bg-white">
             <div className="h-1.5 bg-linear-to-r from-indigo-500 to-violet-500" />
             <div className="space-y-3 p-4 sm:p-5">
@@ -155,9 +155,9 @@ export const DesktopDemo = ({
                 <div
                   key={group.label}
                   style={{ gridColumn: `span ${group.span}` }}
-                  className="border-gray-100 border-l py-2 text-left"
+                  className="border-gray-100 border-s py-2 text-start"
                 >
-                  <span className="pl-3 font-medium text-gray-700 text-xs tracking-wide">
+                  <span className="ps-3 font-medium text-gray-700 text-xs tracking-wide">
                     {group.label}
                   </span>
                 </div>
@@ -169,7 +169,7 @@ export const DesktopDemo = ({
                     key={option.start.toISOString()}
                     className={cn(
                       "border-gray-100 border-t pt-2.5 text-gray-500 text-xs",
-                      slotIndex === 0 && "border-l",
+                      slotIndex === 0 && "border-s",
                     )}
                   >
                     {slotIndex === 0 && (
@@ -198,8 +198,8 @@ export const DesktopDemo = ({
                       className={cn(
                         "space-y-1 py-2.5 text-xs",
                         slotIndex === 0
-                          ? "border-gray-100 border-l"
-                          : "border-gray-50 border-l",
+                          ? "border-gray-100 border-s"
+                          : "border-gray-50 border-s",
                       )}
                     >
                       <div className="text-gray-700">
@@ -216,7 +216,7 @@ export const DesktopDemo = ({
               )}
               {preset.participants.map((participant) => (
                 <React.Fragment key={participant.name}>
-                  <div className="flex items-center gap-2.5 border-gray-100 border-t px-3 py-3 text-left">
+                  <div className="flex items-center gap-2.5 border-gray-100 border-t px-3 py-3 text-start">
                     <Avatar size="sm" className="size-7" bordered={false}>
                       <AvatarFallback seed={participant.name}>
                         {getInitials(participant.name)}
@@ -232,8 +232,8 @@ export const DesktopDemo = ({
                       className={cn(
                         "flex items-center justify-center border-gray-100 border-t",
                         index % 2 === 0
-                          ? "border-l"
-                          : "border-gray-50 border-l",
+                          ? "border-s"
+                          : "border-gray-50 border-s",
                       )}
                     >
                       <VoteIcon vote={vote} />

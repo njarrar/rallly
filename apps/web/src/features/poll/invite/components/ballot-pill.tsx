@@ -25,7 +25,7 @@ export function BallotPill({
         "pointer-events-auto flex items-center",
         bar
           ? "w-full gap-2"
-          : "ml-auto gap-1 rounded-xl bg-gray-100/80 p-1 shadow-xs backdrop-blur-lg dark:bg-gray-800/80",
+          : "ms-auto gap-1 rounded-xl bg-gray-100/80 p-1 shadow-xs backdrop-blur-lg dark:bg-gray-800/80",
       )}
     >
       {children}

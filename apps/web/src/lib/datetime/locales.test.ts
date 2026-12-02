@@ -42,20 +42,37 @@ describe("getLocaleDefaults", () => {
 describe("getWeekdayNames", () => {
   it("starts with Sunday for en", () => {
     expect(getWeekdayNames("en")).toEqual([
-      { day: 0, label: "Sunday", short: "Sun" },
-      { day: 1, label: "Monday", short: "Mon" },
-      { day: 2, label: "Tuesday", short: "Tue" },
-      { day: 3, label: "Wednesday", short: "Wed" },
-      { day: 4, label: "Thursday", short: "Thu" },
-      { day: 5, label: "Friday", short: "Fri" },
-      { day: 6, label: "Saturday", short: "Sat" },
+      { day: 0, label: "Sunday", short: "Sun", narrow: "S" },
+      { day: 1, label: "Monday", short: "Mon", narrow: "M" },
+      { day: 2, label: "Tuesday", short: "Tue", narrow: "T" },
+      { day: 3, label: "Wednesday", short: "Wed", narrow: "W" },
+      { day: 4, label: "Thursday", short: "Thu", narrow: "T" },
+      { day: 5, label: "Friday", short: "Fri", narrow: "F" },
+      { day: 6, label: "Saturday", short: "Sat", narrow: "S" },
     ]);
   });
 
   it("starts with Monday for de, keeping canonical day numbers", () => {
     const weekdays = getWeekdayNames("de");
-    expect(weekdays[0]).toEqual({ day: 1, label: "Montag", short: "Mo" });
-    expect(weekdays[6]).toEqual({ day: 0, label: "Sonntag", short: "So" });
+    expect(weekdays[0]).toEqual({
+      day: 1,
+      label: "Montag",
+      short: "Mo",
+      narrow: "M",
+    });
+    expect(weekdays[6]).toEqual({
+      day: 0,
+      label: "Sonntag",
+      short: "So",
+      narrow: "S",
+    });
+  });
+
+  // Every Arabic day name starts with the article "ال", so compact pickers
+  // fall back to these one-letter forms.
+  it("gives a distinct narrow name for each day in ar", () => {
+    const narrow = getWeekdayNames("ar").map((weekday) => weekday.narrow);
+    expect(new Set(narrow).size).toBe(7);
   });
 
   it("localizes the abbreviated names", () => {

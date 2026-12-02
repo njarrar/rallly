@@ -69,7 +69,7 @@ export function ContentGridLink({
     >
       {children}
       <ArrowRightIcon
-        className="size-3 transition-transform group-hover:translate-x-0.5"
+        className="cn-rtl-flip size-3 transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5"
         aria-hidden="true"
       />
     </a>

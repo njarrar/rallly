@@ -98,7 +98,7 @@ function DialogContent({
             {children}
           </div>
           {showCloseButton && (
-            <DialogClose className="absolute top-4 right-4 z-20 rounded-xs opacity-70 ring-offset-background transition-opacity hover:opacity-100 focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0">
+            <DialogClose className="absolute end-4 top-4 z-20 rounded-xs opacity-70 ring-offset-background transition-opacity hover:opacity-100 focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0">
               <XIcon />
               <span className="sr-only">Close</span>
             </DialogClose>
@@ -116,7 +116,7 @@ function DialogHeader({ className, ...props }: React.ComponentProps<"div">) {
       className={cn(
         "dialog-edge:pb-2",
         // Only the first row sits beside the close button.
-        "dialog-edge:in-data-close-button:*:first:pr-8",
+        "dialog-edge:in-data-close-button:*:first:pe-8",
         className,
       )}
       {...props}

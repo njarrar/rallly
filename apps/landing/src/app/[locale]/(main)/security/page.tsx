@@ -146,7 +146,7 @@ export default async function Security(props: {
       <Section className="relative border-b-0">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-y-0 right-0 hidden w-[48rem] translate-x-1/2 text-gray-700 [mask-composite:intersect] [mask-image:radial-gradient(closest-side,black_30%,transparent_100%),linear-gradient(to_right,black_40%,transparent_52%)] lg:block xl:w-[52rem] xl:translate-x-1/4 xl:[mask-image:radial-gradient(closest-side,black_30%,transparent_100%)]"
+          className="pointer-events-none absolute inset-y-0 end-0 hidden w-[48rem] translate-x-1/2 text-gray-700 [mask-composite:intersect] [mask-image:radial-gradient(closest-side,black_30%,transparent_100%),linear-gradient(to_right,black_40%,transparent_52%)] lg:block xl:w-[52rem] xl:translate-x-1/4 rtl:-translate-x-1/2 rtl:xl:-translate-x-1/4 xl:[mask-image:radial-gradient(closest-side,black_30%,transparent_100%)] rtl:[mask-image:radial-gradient(closest-side,black_30%,transparent_100%),linear-gradient(to_left,black_40%,transparent_52%)] rtl:xl:[mask-image:radial-gradient(closest-side,black_30%,transparent_100%)]"
         >
           <Perimeter />
         </div>
@@ -158,7 +158,7 @@ export default async function Security(props: {
             title="Securely scheduling for thousands of organizations"
             description="Every part of Rallly is built to protect your data, on trusted infrastructure with a codebase anyone can audit. Your schedule is nobody's business but yours."
           />
-          <Stats className="mx-0 mt-8 text-left sm:mt-24">
+          <Stats className="mx-0 mt-8 text-start sm:mt-24">
             <PeopleBadge locale={locale} live>
               {format.format(voterCount)} people
             </PeopleBadge>{" "}
@@ -264,11 +264,11 @@ export default async function Security(props: {
               content lines up with the heading while every cell stays the
               same size */}
           <div className="-mx-4 overflow-hidden sm:-mx-6">
-            <ul className="-mt-px -ml-px grid grid-cols-2 sm:grid-cols-3">
+            <ul className="-ms-px -mt-px grid grid-cols-2 sm:grid-cols-3">
               {providers.map((provider) => (
                 <li
                   key={provider.name}
-                  className="flex flex-col gap-y-4 border-t border-l p-4 sm:p-6"
+                  className="flex flex-col gap-y-4 border-s border-t p-4 sm:p-6"
                 >
                   <div className="flex items-start justify-between gap-x-4">
                     <a
@@ -308,7 +308,7 @@ export default async function Security(props: {
           >
             See the full subprocessor list in Annex 2 of our DPA
             <ArrowRightIcon
-              className="size-3 transition-transform group-hover:translate-x-0.5"
+              className="cn-rtl-flip size-3 transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5"
               aria-hidden="true"
             />
           </LinkBase>

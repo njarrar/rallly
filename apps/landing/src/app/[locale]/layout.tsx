@@ -1,6 +1,6 @@
 import "./globals.css";
 
-import languages from "@rallly/languages";
+import languages, { getLocaleDirection } from "@rallly/languages";
 import { PostHogInit } from "@rallly/posthog/client";
 import { cn } from "@rallly/ui";
 import { Analytics } from "@vercel/analytics/react";
@@ -43,6 +43,7 @@ export default async function Root(props: {
     // clip on the main thread, so they jitter while scrolling.
     <html
       lang={locale}
+      dir={getLocaleDirection(locale)}
       className={cn(sans.className, display.variable, "overflow-x-clip")}
     >
       <body>

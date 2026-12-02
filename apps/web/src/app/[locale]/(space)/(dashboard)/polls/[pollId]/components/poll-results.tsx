@@ -665,7 +665,7 @@ function ResultsList({
     return (
       <li
         key={option.id}
-        className="col-span-full grid min-h-14 grid-cols-subgrid items-center gap-x-6 border-button-outline border-b py-3 pr-5 pl-4 last:border-b-0 hover:bg-foreground/[0.04] dark:hover:bg-foreground/[0.02]"
+        className="col-span-full grid min-h-14 grid-cols-subgrid items-center gap-x-6 border-button-outline border-b py-3 ps-4 pe-5 last:border-b-0 hover:bg-foreground/[0.04] dark:hover:bg-foreground/[0.02]"
       >
         <OptionDay option={option} floating={floating} />
         {hasTimes ? (
@@ -732,7 +732,7 @@ function ResultsList({
           >
             {/* Runs the group's height; the label sits level with its first
                 option. */}
-            <div className="border-button-outline border-r px-5">
+            <div className="border-button-outline border-e px-5">
               <div className="flex h-16 items-center">
                 <MonthLabel
                   month={month.parts.month}
@@ -905,9 +905,9 @@ function ExpandNamesButton({
         }
       >
         {expanded ? (
-          <ChevronsLeftIcon aria-hidden="true" />
+          <ChevronsLeftIcon aria-hidden="true" className="cn-rtl-flip" />
         ) : (
-          <ChevronsRightIcon aria-hidden="true" />
+          <ChevronsRightIcon aria-hidden="true" className="cn-rtl-flip" />
         )}
       </TooltipTrigger>
       <TooltipContent>{label}</TooltipContent>
@@ -972,7 +972,7 @@ function ResultsTable({
             <th
               rowSpan={2}
               className={cn(
-                "sticky top-0 left-0 z-30 w-px border-r border-b bg-gray-50 px-3 pb-3 align-bottom dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))]",
+                "sticky start-0 top-0 z-30 w-px border-e border-b bg-gray-50 px-3 pb-3 align-bottom dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))]",
                 namesExpanded ? "text-end" : "text-center",
               )}
             >
@@ -998,7 +998,7 @@ function ResultsTable({
                 key={group.id}
                 scope="colgroup"
                 colSpan={group.options.length}
-                className="sticky top-0 z-20 h-11 border-r border-b bg-card px-4 text-start last:border-r-0 dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))]"
+                className="sticky top-0 z-20 h-11 border-e border-b bg-card px-4 text-start last:border-e-0 dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))]"
               >
                 <MonthLabel
                   month={group.parts.month}
@@ -1024,7 +1024,7 @@ function ResultsTable({
                   onMouseEnter={() => setHoveredId(option.id)}
                   className={cn(
                     // Pinned under the month row; solid, so rows scroll under it.
-                    "sticky top-11 z-20 border-r border-b px-4 py-3 text-center align-top last:border-r-0",
+                    "sticky top-11 z-20 border-e border-b px-4 py-3 text-center align-top last:border-e-0",
                     hoveredId === option.id
                       ? "bg-[color-mix(in_oklab,var(--color-foreground)_4%,var(--color-card))] dark:bg-[color-mix(in_oklab,var(--color-foreground)_5%,var(--color-background))]"
                       : "bg-card dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))]",
@@ -1086,7 +1086,7 @@ function ResultsTable({
             <tr>
               <th
                 scope="row"
-                className="sticky left-0 z-10 border-r bg-gray-50 px-5 py-3 dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))]"
+                className="sticky start-0 z-10 border-e bg-gray-50 px-5 py-3 dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))]"
               >
                 <span className="inline-block size-5" />
               </th>
@@ -1120,7 +1120,7 @@ function ResultsTable({
                 <th
                   scope="row"
                   className={cn(
-                    "sticky left-0 z-10 border-r border-b bg-gray-50 px-5 py-3 text-start font-normal group-hover/row:bg-gray-100 dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))] dark:group-hover/row:bg-[color-mix(in_oklab,var(--color-foreground)_5%,var(--color-background))]",
+                    "sticky start-0 z-10 border-e border-b bg-gray-50 px-5 py-3 text-start font-normal group-hover/row:bg-gray-100 dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))] dark:group-hover/row:bg-[color-mix(in_oklab,var(--color-foreground)_5%,var(--color-background))]",
                     namesExpanded && "w-48 max-w-48",
                   )}
                 >
@@ -1140,7 +1140,7 @@ function ResultsTable({
                       key={option.id}
                       onMouseEnter={() => setHoveredId(option.id)}
                       className={cn(
-                        "relative border-r border-b text-center last:border-r-0 group-hover/row:bg-foreground/[0.04] dark:group-hover/row:bg-foreground/[0.02]",
+                        "relative border-e border-b text-center last:border-e-0 group-hover/row:bg-foreground/[0.04] dark:group-hover/row:bg-foreground/[0.02]",
                         hoveredId === option.id &&
                           "bg-foreground/[0.04] dark:bg-foreground/[0.02]",
                       )}
@@ -1171,7 +1171,7 @@ function ResultsTable({
             <tr>
               <th
                 scope="row"
-                className="sticky left-0 z-10 border-t border-r bg-gray-50 px-5 py-3 text-start font-normal text-muted-foreground dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))]"
+                className="sticky start-0 z-10 border-e border-t bg-gray-50 px-5 py-3 text-start font-normal text-muted-foreground dark:bg-[color-mix(in_oklab,var(--color-foreground)_3%,var(--color-background))]"
               >
                 <span className="sr-only">
                   <Trans
@@ -1187,7 +1187,7 @@ function ResultsTable({
                     key={option.id}
                     onMouseEnter={() => setHoveredId(option.id)}
                     className={cn(
-                      "border-t border-r px-2 py-3 last:border-r-0",
+                      "border-e border-t px-2 py-3 last:border-e-0",
                       hoveredId === option.id &&
                         "bg-foreground/[0.04] dark:bg-foreground/[0.02]",
                     )}

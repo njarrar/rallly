@@ -156,11 +156,11 @@ async function PageContent({ params, searchParams }: PageProps) {
         className={cn(
           "shrink-0 pt-4 lg:flex lg:h-16 lg:items-center lg:pt-0",
           // Only the toggles: beside the brand's icon rather than a row of their own.
-          brand && "max-lg:absolute max-lg:top-0 max-lg:right-0",
+          brand && "max-lg:absolute max-lg:end-0 max-lg:top-0",
         )}
       >
         <div className="flex flex-wrap items-start gap-x-3 px-4 lg:w-full lg:flex-nowrap lg:items-center lg:gap-x-4 lg:px-4">
-          <div className="ml-auto flex h-12 shrink-0 items-center gap-1">
+          <div className="ms-auto flex h-12 shrink-0 items-center gap-1">
             {canManage ? (
               <ManagePollLink pollId={poll.id} loggedIn={!!responder}>
                 {t("managePoll", { defaultValue: "Manage poll" })}
@@ -193,7 +193,10 @@ async function PageContent({ params, searchParams }: PageProps) {
           </div>
           {/* Below lg the title lives here, unless a brand heads the sidebar. */}
           {brand ? null : (
-            <h1 className="order-last mt-2 basis-full text-balance font-semibold text-xl tracking-tight lg:hidden">
+            <h1
+              dir="auto"
+              className="order-last mt-2 basis-full text-balance font-semibold text-xl tracking-tight lg:hidden"
+            >
               {poll.title}
             </h1>
           )}

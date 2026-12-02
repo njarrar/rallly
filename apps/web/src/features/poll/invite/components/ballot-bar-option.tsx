@@ -29,7 +29,7 @@ const borderHover: Record<BallotVote | "none", string> = {
 };
 
 const rowClassName =
-  "relative isolate flex min-h-12.5 w-full items-center gap-3 overflow-hidden rounded-xl border bg-card py-1.5 pr-3.5 pl-3 text-left";
+  "relative isolate flex min-h-12.5 w-full items-center gap-3 overflow-hidden rounded-xl border bg-card py-1.5 pe-3.5 ps-3 text-start";
 
 /**
  * One option as a single bar: its width is the share of the group who can make
@@ -89,7 +89,7 @@ export function BallotBarOption({
         <span
           aria-hidden="true"
           className={cn(
-            "absolute inset-y-0 left-0 -z-10 w-full origin-left transition-[transform,background-color] duration-200 motion-reduce:transition-none",
+            "absolute inset-y-0 start-0 -z-10 w-full origin-left transition-[transform,background-color] duration-200 motion-reduce:transition-none rtl:origin-right",
             barTint[vote ?? "none"],
           )}
           // Scaled, not sized, so a changing count animates without layout.

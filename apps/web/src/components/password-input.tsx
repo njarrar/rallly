@@ -28,7 +28,7 @@ export const PasswordInput = React.forwardRef<
       />
       <InputGroupAddon
         align="inline-end"
-        className={cn("has-[>button]:mr-0", large ? "pr-2" : "pr-1.5")}
+        className={cn("has-[>button]:me-0", large ? "pe-2" : "pe-1.5")}
       >
         <InputGroupButton
           variant="ghost"

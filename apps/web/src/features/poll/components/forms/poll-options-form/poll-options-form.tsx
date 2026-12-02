@@ -105,11 +105,11 @@ const PollOptionsForm = ({
                 <Tabs value={field.value} onValueChange={field.onChange}>
                   <TabsList className="w-full">
                     <TabsTrigger className="grow" value="month">
-                      <CalendarIcon className="mr-2 size-4" />
+                      <CalendarIcon className="me-2 size-4" />
                       <Trans i18nKey="monthView" defaults="Month view" />
                     </TabsTrigger>
                     <TabsTrigger className="grow" value="week">
-                      <TableIcon className="mr-2 size-4" />
+                      <TableIcon className="me-2 size-4" />
                       <Trans i18nKey="weekView" defaults="Week view" />
                     </TabsTrigger>
                   </TabsList>

@@ -119,7 +119,7 @@ function TableControls({
                     disabled={!canScrollPrev}
                     onClick={onGoToPreviousPage}
                   >
-                    <ArrowLeftIcon className="text-muted-foreground" />
+                    <ArrowLeftIcon className="cn-rtl-flip text-muted-foreground" />
                   </Button>
                 }
               />
@@ -140,10 +140,10 @@ function TableControls({
                     disabled={!canScrollNext}
                     onClick={onGoToNextPage}
                   >
-                    <ArrowRightIcon className="text-muted-foreground" />
+                    <ArrowRightIcon className="cn-rtl-flip text-muted-foreground" />
                     {showScrollIndicator ? (
-                      <span className="absolute -top-0.5 -right-0.5 flex size-2">
-                        <span className="absolute top-0 right-0 inline-flex h-full w-full animate-ping rounded-full bg-rose-400 opacity-75" />
+                      <span className="absolute -end-0.5 -top-0.5 flex size-2">
+                        <span className="absolute end-0 top-0 inline-flex h-full w-full animate-ping rounded-full bg-rose-400 opacity-75" />
                         <span className="relative inline-flex size-2 rounded-full bg-rose-500" />
                       </span>
                     ) : null}
@@ -339,7 +339,7 @@ const DesktopPoll: React.FunctionComponent = () => {
         <div
           className={cn(
             expanded
-              ? "fixed top-0 left-0 z-50 flex h-full w-full items-center justify-center p-8"
+              ? "fixed start-0 top-0 z-50 flex h-full w-full items-center justify-center p-8"
               : "",
           )}
         >
@@ -364,7 +364,7 @@ const DesktopPoll: React.FunctionComponent = () => {
                     aria-label={t("addParticipant", {
                       defaultValue: "Add participant",
                     })}
-                    className="ml-2"
+                    className="ms-2"
                     size="icon-xs"
                     data-testid="add-participant-button"
                     onClick={() => {
@@ -401,7 +401,7 @@ const DesktopPoll: React.FunctionComponent = () => {
                   <div
                     aria-hidden="true"
                     className={cn(
-                      "pointer-events-none absolute top-0 bottom-3 left-[235px] z-30 w-4 border-l bg-linear-to-r from-gray-800/5 via-transparent to-transparent transition-opacity",
+                      "pointer-events-none absolute start-[235px] top-0 bottom-3 z-30 w-4 border-s bg-linear-to-r from-gray-800/5 via-transparent to-transparent transition-opacity rtl:bg-linear-to-l",
                       x > 0 ? "opacity-100" : "opacity-0",
                     )}
                   />

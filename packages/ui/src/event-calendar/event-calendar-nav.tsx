@@ -184,7 +184,7 @@ function EventCalendarNavPrev({
             hugeicons="ArrowLeft01Icon"
             phosphor="CaretLeftIcon"
             remixicon="RiArrowLeftSLine"
-            className="size-4"
+            className="cn-rtl-flip size-4"
             aria-hidden="true"
           />
         )}
@@ -224,7 +224,7 @@ function EventCalendarNavNext({
             hugeicons="ArrowRight01Icon"
             phosphor="CaretRightIcon"
             remixicon="RiArrowRightSLine"
-            className="size-4"
+            className="cn-rtl-flip size-4"
             aria-hidden="true"
           />
         )}

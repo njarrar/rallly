@@ -19,7 +19,7 @@ export function HeroAnnouncement({
       className="group inline text-pretty text-sm/6"
     >
       <span
-        className="mr-2.5 inline-block size-2 rounded-full bg-primary align-[1px]"
+        className="me-2.5 inline-block size-2 rounded-full bg-primary align-[1px]"
         aria-hidden="true"
       />
       <span className="sr-only">{badge} </span>
@@ -27,7 +27,7 @@ export function HeroAnnouncement({
         {children}
       </span>
       <ArrowRightIcon
-        className="ml-1.5 inline size-3.5 align-[-2px] text-gray-400 transition-transform group-hover:translate-x-0.5 group-active:translate-x-0.5"
+        className="cn-rtl-flip ms-1.5 inline size-3.5 align-[-2px] text-gray-400 transition-transform group-hover:translate-x-0.5 group-active:translate-x-0.5 rtl:group-active:-translate-x-0.5 rtl:group-hover:-translate-x-0.5"
         aria-hidden="true"
       />
     </LinkBase>

@@ -57,8 +57,8 @@ const cellClassName = cn(
   // with primary text. Squared off by default so the days read as one
   // continuous block; only the endpoints round their outer edge.
   "data-[selected]:rounded-none data-[selected]:bg-primary/10 data-[selected]:text-primary",
-  "data-[selection-start]:rounded-l-control-sm",
-  "data-[selection-end]:rounded-r-control-sm",
+  "data-[selection-start]:rounded-s-control-sm",
+  "data-[selection-end]:rounded-e-control-sm",
   "data-[outside-month]:invisible",
   "data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
   "data-[unavailable]:pointer-events-none data-[unavailable]:line-through data-[unavailable]:opacity-50",
@@ -134,11 +134,11 @@ function DateRangePicker({
           >
             <header className="relative flex items-center justify-between pb-3">
               <RAButton slot="previous" className={navButtonClassName}>
-                <ChevronLeftIcon className="size-4" />
+                <ChevronLeftIcon className="cn-rtl-flip size-4" />
               </RAButton>
               <Heading className="font-medium text-sm" />
               <RAButton slot="next" className={navButtonClassName}>
-                <ChevronRightIcon className="size-4" />
+                <ChevronRightIcon className="cn-rtl-flip size-4" />
               </RAButton>
             </header>
             <div className="flex flex-col gap-4 md:flex-row">

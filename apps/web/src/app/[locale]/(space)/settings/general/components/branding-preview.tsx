@@ -62,7 +62,7 @@ export function BrandingPreview({
       }
       className="relative overflow-hidden rounded-lg border bg-gray-100 px-4 pt-12 dark:bg-gray-900 dark:[--primary-foreground:var(--preview-primary-dark-foreground)] dark:[--primary:var(--preview-primary-dark)]"
     >
-      <Badge className="absolute top-2.5 right-3 z-10" size="sm">
+      <Badge className="absolute end-3 top-2.5 z-10" size="sm">
         <Trans i18nKey="preview" defaults="Preview" />
       </Badge>
       {/* Decorative: it restates settings already present as real controls */}

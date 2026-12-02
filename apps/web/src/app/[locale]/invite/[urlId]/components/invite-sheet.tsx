@@ -104,7 +104,7 @@ function InviteSheetPanel({
       showCloseButton={false}
       className={cn("flex flex-col gap-0 overflow-hidden p-0", className)}
     >
-      <SheetHeader className="h-14 shrink-0 flex-row items-center justify-between gap-2 space-y-0 border-b py-0 pr-2.5 pl-4 text-left">
+      <SheetHeader className="h-14 shrink-0 flex-row items-center justify-between gap-2 space-y-0 border-b py-0 ps-4 pe-2.5 text-start">
         <SheetTitle className="min-w-0 truncate tracking-tight">
           {title}
         </SheetTitle>

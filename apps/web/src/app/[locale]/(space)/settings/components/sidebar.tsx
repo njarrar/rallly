@@ -146,7 +146,7 @@ export function SpaceSidebarMenu() {
             label: t("members", { defaultValue: "Members" }),
             icon: <UsersIcon />,
             href: "/members",
-            suffix: <ArrowUpRightIcon className="ml-auto" />,
+            suffix: <ArrowUpRightIcon className="ms-auto" />,
             onClick: () => {
               posthog?.capture("space_settings:members_link_click");
             },

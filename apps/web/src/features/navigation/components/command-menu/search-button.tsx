@@ -22,7 +22,7 @@ function ShortcutHint() {
     return null;
   }
 
-  return <kbd className="ml-2 font-sans opacity-75">{modifier}K</kbd>;
+  return <kbd className="ms-2 font-sans opacity-75">{modifier}K</kbd>;
 }
 
 export function SearchButton() {

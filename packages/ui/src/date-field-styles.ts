@@ -9,7 +9,7 @@ import { cn } from "./lib/utils";
  * through `has-[]` selectors, so the states are re-expressed here.
  */
 export const fieldGroupClassName = cn(
-  "flex h-9 w-full min-w-0 items-center rounded-control border border-input bg-white py-1 pr-1 pl-2 text-sm outline-none transition-colors dark:bg-input/30",
+  "flex h-9 w-full min-w-0 items-center rounded-control border border-input bg-white py-1 ps-2 pe-1 text-sm outline-none transition-colors dark:bg-input/30",
   "data-[focus-within]:border-ring data-[focus-within]:ring-3 data-[focus-within]:ring-ring/50",
   "data-[invalid]:border-destructive data-[invalid]:ring-3 data-[invalid]:ring-destructive/20 dark:data-[invalid]:ring-destructive/40",
   "data-[disabled]:opacity-50",
@@ -37,7 +37,7 @@ export const segmentClassName = cn(
 
 /** Matches the Button `icon-sm` footprint, sized for the h-9 field. */
 export const triggerButtonClassName = cn(
-  "ml-auto inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-control-sm text-muted-foreground outline-none transition-colors",
+  "ms-auto inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-control-sm text-muted-foreground outline-none transition-colors",
   "hover:bg-accent hover:text-foreground",
   "data-[focus-visible]:ring-3 data-[focus-visible]:ring-ring/50",
 );

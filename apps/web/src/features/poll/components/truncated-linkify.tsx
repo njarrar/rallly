@@ -47,21 +47,25 @@ export const truncateLink = (href: string, text: string, key: number) => {
   }
 };
 
+// User-written text keeps its own direction, so an English comment reads
+// correctly on an Arabic page and the other way round.
 const TruncatedLinkify = ({ children }: { children: React.ReactNode }) => {
   return (
-    <Linkify
-      options={{
-        render: ({ attributes, content }) => {
-          return truncateLink(
-            attributes.href,
-            content,
-            attributes.key as number,
-          );
-        },
-      }}
-    >
-      {children}
-    </Linkify>
+    <span dir="auto">
+      <Linkify
+        options={{
+          render: ({ attributes, content }) => {
+            return truncateLink(
+              attributes.href,
+              content,
+              attributes.key as number,
+            );
+          },
+        }}
+      >
+        {children}
+      </Linkify>
+    </span>
   );
 };
 

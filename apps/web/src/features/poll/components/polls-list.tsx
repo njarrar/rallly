@@ -82,7 +82,7 @@ function PollTitleLink({
         className="min-w-0 truncate text-sm outline-none after:absolute after:inset-0"
         href={`/polls/${id}`}
       >
-        {title}
+        <span dir="auto">{title}</span>
       </HoverPrefetchLink>
       {status === "closed" && closedReason === "auto" && (
         <Tooltip>

@@ -96,7 +96,7 @@ export function WebhookHealth({
     case "healthy":
       return (
         <Badge variant="green">
-          <CircleCheckIcon className="mr-1 size-3.5" />
+          <CircleCheckIcon className="me-1 size-3.5" />
           {lastAttempt ? (
             <Trans
               i18nKey="webhookLastDeliverySucceeded"
@@ -113,7 +113,7 @@ export function WebhookHealth({
             className={badgeVariants({ variant: "amber" })}
             render={<button type="button" />}
           >
-            <TriangleAlertIcon className="mr-1 size-3.5" />
+            <TriangleAlertIcon className="me-1 size-3.5" />
             <Trans i18nKey="webhookHealthFailing" defaults="Failing" />
           </PopoverTrigger>
           <PopoverContent align="end">
@@ -154,7 +154,7 @@ export function WebhookHealth({
             className={badgeVariants({ variant: "destructive" })}
             render={<button type="button" />}
           >
-            <CircleXIcon className="mr-1 size-3.5" />
+            <CircleXIcon className="me-1 size-3.5" />
             <Trans
               i18nKey="webhookHealthDisabledAfterFailures"
               defaults="Turned off after failures"

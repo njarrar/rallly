@@ -8,7 +8,7 @@ export function LastUsedBadge() {
     <span
       className={cn(
         badgeVariants({ variant: "secondary", size: "sm" }),
-        "absolute -top-2.5 right-3 border bg-popover text-muted-foreground",
+        "absolute end-3 -top-2.5 border bg-popover text-muted-foreground",
       )}
     >
       <Trans i18nKey="lastUsedLoginMethod" defaults="Last used" />

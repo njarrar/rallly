@@ -135,21 +135,21 @@ function EventTypeCard({
       <div className="mt-auto p-3">
         <div className="flex flex-wrap gap-1">
           <Badge>
-            <ClockIcon className="mr-1 -ml-0.5 size-4" />
+            <ClockIcon className="-ms-0.5 me-1 size-4" />
             <Duration minutes={duration} />
           </Badge>
           {capacity !== null ? (
             <Badge>
-              <ArmchairIcon className="mr-1 -ml-0.5 size-4" />
+              <ArmchairIcon className="-ms-0.5 me-1 size-4" />
               <span>{capacity}</span>
             </Badge>
           ) : null}
           {locationType && locationLabel ? (
             <Badge>
               {locationType === "in_person" ? (
-                <MapPinIcon className="mr-1 -ml-0.5 size-4" />
+                <MapPinIcon className="-ms-0.5 me-1 size-4" />
               ) : (
-                <Link2Icon className="mr-1 -ml-0.5 size-4" />
+                <Link2Icon className="-ms-0.5 me-1 size-4" />
               )}
               <span className="truncate">{locationLabel}</span>
             </Badge>

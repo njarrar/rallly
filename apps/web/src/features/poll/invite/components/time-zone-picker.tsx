@@ -66,7 +66,7 @@ export function TimeZonePicker({
         ref={triggerRef}
         type="button"
         className={cn(
-          "inline-flex items-center gap-1 text-left underline decoration-muted-foreground/60 decoration-dotted underline-offset-4 hover:decoration-foreground",
+          "inline-flex items-center gap-1 text-start underline decoration-muted-foreground/60 decoration-dotted underline-offset-4 hover:decoration-foreground",
           className,
         )}
         // Fetched ahead of the click, so the list is there when the dialog opens.

@@ -100,7 +100,7 @@ function VoteDot({ type }: { type?: VoteType }) {
   return (
     <span
       className={cn(
-        "absolute right-0 bottom-0 size-2 rounded-full ring-2 ring-popover",
+        "absolute end-0 bottom-0 size-2 rounded-full ring-2 ring-popover",
         type
           ? voteDotColor[type]
           : "bg-popover shadow-[inset_0_0_0_1.5px_var(--color-gray-400)]",

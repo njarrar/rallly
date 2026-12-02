@@ -296,7 +296,7 @@ export function EditPoll({
         <PollOptionsForm disableTimeZoneChange={hasVotes} />
         <PollSettingsForm hasTentativeVotes={hasTentativeVotes} />
         <div className="sticky bottom-0 z-20 flex justify-center pt-2 pb-6">
-          <div className="flex w-full max-w-md items-center justify-between gap-x-4 rounded-dock border border-popover-border bg-popover py-2 pr-2 pl-5 shadow-2xl shadow-black/40">
+          <div className="flex w-full max-w-md items-center justify-between gap-x-4 rounded-dock border border-popover-border bg-popover py-2 ps-5 pe-2 shadow-2xl shadow-black/40">
             <p className="min-w-0 truncate text-muted-foreground text-sm">
               <SelectedOptionsCount />
             </p>

@@ -1,6 +1,7 @@
 import "./globals.css";
 
-import { supportedLngs } from "@rallly/languages";
+import { getLocaleDirection, supportedLngs } from "@rallly/languages";
+import { DirectionProvider } from "@rallly/ui/direction";
 import { Toaster } from "@rallly/ui/sonner";
 import { TooltipProvider } from "@rallly/ui/tooltip";
 import { domAnimation, LazyMotion } from "motion/react";
@@ -78,6 +79,7 @@ export default async function Root({
   return (
     <html
       lang={locale}
+      dir={getLocaleDirection(locale)}
       className={inter.className}
       suppressHydrationWarning={true}
       style={brandingStyles}
@@ -103,18 +105,22 @@ export default async function Root({
               <BrandingProvider value={brandingConfig}>
                 <Toaster />
                 <I18nProvider locale={locale} resources={resources}>
-                  <TRPCProvider>
-                    <LazyMotion features={domAnimation}>
-                      <SkipNavLink />
-                      <TimeZoneSync>
-                        <TooltipProvider>
-                          <Suspense>
-                            <PostHogSessionInit>{children}</PostHogSessionInit>
-                          </Suspense>
-                        </TooltipProvider>
-                      </TimeZoneSync>
-                    </LazyMotion>
-                  </TRPCProvider>
+                  <DirectionProvider direction={getLocaleDirection(locale)}>
+                    <TRPCProvider>
+                      <LazyMotion features={domAnimation}>
+                        <SkipNavLink />
+                        <TimeZoneSync>
+                          <TooltipProvider>
+                            <Suspense>
+                              <PostHogSessionInit>
+                                {children}
+                              </PostHogSessionInit>
+                            </Suspense>
+                          </TooltipProvider>
+                        </TimeZoneSync>
+                      </LazyMotion>
+                    </TRPCProvider>
+                  </DirectionProvider>
                 </I18nProvider>
               </BrandingProvider>
             </InstancePolicyProvider>

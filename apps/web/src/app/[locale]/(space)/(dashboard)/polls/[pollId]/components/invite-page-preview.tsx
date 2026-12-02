@@ -72,7 +72,7 @@ export function InvitePagePreview({ inviteLink }: { inviteLink: string }) {
             </div>
           </div>
         </div>
-        <div className="flex min-w-0 flex-1 flex-col border-l">
+        <div className="flex min-w-0 flex-1 flex-col border-s">
           <div className="flex h-6 shrink-0 items-center gap-1 border-b px-2.5">
             <CalendarIcon className="size-2.5 text-muted-foreground" />
             <Bar className="w-14 bg-foreground/20 dark:bg-foreground/25" />
@@ -95,7 +95,7 @@ export function InvitePagePreview({ inviteLink }: { inviteLink: string }) {
               </div>
             ))}
           </div>
-          <div className="absolute right-2.5 bottom-4 h-3.5 w-11 rounded bg-primary" />
+          <div className="absolute end-2.5 bottom-4 h-3.5 w-11 rounded bg-primary" />
         </div>
       </div>
     </a>

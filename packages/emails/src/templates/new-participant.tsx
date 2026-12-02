@@ -1,3 +1,4 @@
+import { getLocaleDirection } from "@rallly/languages";
 import { Head, Hr, Html, Img, Preview } from "@react-email/components";
 import { Trans } from "react-i18next/TransWithoutContext";
 
@@ -11,6 +12,7 @@ import {
   Container,
   Heading,
   Link,
+  quoteStyle,
   Section,
   Strong,
   Text,
@@ -54,7 +56,7 @@ async function NewParticipantEmail({
         defaultValue: "Go to your poll to see the new response.",
       });
   return (
-    <Html>
+    <Html lang={locale} dir={getLocaleDirection(locale)}>
       <Head />
       <Preview>{previewText}</Preview>
       <Body>
@@ -86,13 +88,10 @@ async function NewParticipantEmail({
             />
           </Text>
           {note ? (
-            <Section
-              style={{
-                borderLeft: `3px solid ${borderColor}`,
-                paddingLeft: "16px",
-              }}
-            >
-              <Text style={{ margin: 0, whiteSpace: "pre-wrap" }}>{note}</Text>
+            <Section style={quoteStyle({ locale, color: borderColor })}>
+              <Text dir="auto" style={{ margin: 0, whiteSpace: "pre-wrap" }}>
+                {note}
+              </Text>
             </Section>
           ) : null}
           {note && canReply ? (

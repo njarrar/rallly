@@ -86,7 +86,7 @@ export default async function JoinPage({
                   defaults="You're signed in as"
                 />
               </p>
-              <div className="flex items-center gap-x-2 rounded-full border p-1 pr-2">
+              <div className="flex items-center gap-x-2 rounded-full border p-1 pe-2">
                 <OptimizedAvatarImage
                   src={user.image}
                   name={user.name}

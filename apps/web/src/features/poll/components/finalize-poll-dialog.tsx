@@ -80,7 +80,7 @@ function OptionCell({
     <button
       type="button"
       onClick={onPick}
-      className="block min-w-0 truncate text-left text-sm after:absolute after:inset-0 after:rounded-lg focus-visible:outline-none"
+      className="block min-w-0 truncate text-start text-sm after:absolute after:inset-0 after:rounded-lg focus-visible:outline-none"
     >
       <EventDate
         value={option.startTime}
@@ -359,7 +359,7 @@ function VoteShortcut({
       type="button"
       aria-label={label}
       aria-pressed={pressed}
-      className="inline-flex h-7 items-center gap-1.5 rounded-control-sm border border-input border-dashed pr-3 pl-2 text-muted-foreground text-sm outline-none transition-colors hover:border-solid hover:bg-foreground/3 hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-pressed:border-foreground/15 aria-pressed:border-solid aria-pressed:bg-foreground/6 aria-pressed:text-foreground aria-pressed:hover:border-foreground/25 aria-pressed:hover:bg-foreground/10"
+      className="inline-flex h-7 items-center gap-1.5 rounded-control-sm border border-input border-dashed ps-2 pe-3 text-muted-foreground text-sm outline-none transition-colors hover:border-solid hover:bg-foreground/3 hover:text-foreground focus-visible:ring-[3px] focus-visible:ring-ring/50 aria-pressed:border-foreground/15 aria-pressed:border-solid aria-pressed:bg-foreground/6 aria-pressed:text-foreground aria-pressed:hover:border-foreground/25 aria-pressed:hover:bg-foreground/10"
       onClick={() => {
         posthog?.capture("poll_finalize:vote_shortcut_click", {
           vote_type: voteType === "ifNeedBe" ? "if_need_be" : voteType,
@@ -429,8 +429,8 @@ export function NotifyStep({
     <div className="overflow-hidden rounded-xl border border-card-border bg-card">
       <div
         className={cn(
-          "flex h-12 items-center gap-3 border-card-border border-b bg-muted/40 pr-3",
-          compact ? "pl-5" : "pl-6",
+          "flex h-12 items-center gap-3 border-card-border border-b bg-muted/40 pe-3",
+          compact ? "ps-5" : "ps-6",
         )}
       >
         <Checkbox
@@ -458,7 +458,7 @@ export function NotifyStep({
             }}
           />
         </Label>
-        <div className="ml-auto flex items-center gap-1">
+        <div className="ms-auto flex items-center gap-1">
           {voteTypes.map((voteType) => (
             <VoteShortcut
               key={voteType}
@@ -497,7 +497,7 @@ export function NotifyStep({
             <DataListCell>
               <span className="truncate text-muted-foreground text-sm">
                 {participant.email ?? (
-                  <span className="pr-0.5 italic">
+                  <span className="pe-0.5 italic">
                     <Trans i18nKey="noEmail" defaults="No email" />
                   </span>
                 )}

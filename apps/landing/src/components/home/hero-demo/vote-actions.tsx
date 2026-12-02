@@ -64,7 +64,7 @@ export const VoteActions = ({
                 posthog?.capture("landing:hero_demo_close_click");
                 setSubmitted(false);
               }}
-              className="absolute top-3 right-3 flex size-6 cursor-pointer items-center justify-center rounded-full text-gray-400 hover:bg-gray-100 hover:text-gray-600"
+              className="absolute end-3 top-3 flex size-6 cursor-pointer items-center justify-center rounded-full text-gray-400 hover:bg-gray-100 hover:text-gray-600"
             >
               <XIcon className="size-4" />
             </button>

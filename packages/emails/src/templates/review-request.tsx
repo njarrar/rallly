@@ -1,3 +1,4 @@
+import { getLocaleDirection } from "@rallly/languages";
 import { Head, Html, Preview } from "@react-email/components";
 
 import { resolveChrome } from "../chrome";
@@ -37,7 +38,7 @@ async function ReviewRequestEmail({
 }: ReviewRequestEmailProps) {
   const { t } = await createEmailI18n(locale);
   return (
-    <Html>
+    <Html lang={locale} dir={getLocaleDirection(locale)}>
       <Head />
       <Preview>
         {t("reviewRequest_preview", {

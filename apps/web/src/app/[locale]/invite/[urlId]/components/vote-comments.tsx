@@ -103,7 +103,7 @@ export function VoteCommentsSheet({
           {count > 0 ? (
             <span
               aria-hidden="true"
-              className="absolute -top-1.5 -right-2 flex h-4 min-w-4 items-center justify-center rounded-full bg-primary px-1 font-medium text-[0.625rem] text-primary-foreground tabular-nums leading-none"
+              className="absolute -end-2 -top-1.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-primary px-1 font-medium text-[0.625rem] text-primary-foreground tabular-nums leading-none"
             >
               {count > 99 ? "99+" : count}
             </span>
@@ -223,7 +223,7 @@ function NewCommentForm({
               defaults="Visible to everyone"
             />
           </InputGroupText>
-          <div className="ml-auto flex items-center gap-2">
+          <div className="ms-auto flex items-center gap-2">
             <MaxCharLength
               length={content.length}
               maxLength={MAX_COMMENT_LENGTH}
@@ -270,7 +270,7 @@ function CommentItem({ comment }: { comment: VoteComment }) {
             type="button"
             variant="ghost"
             size="icon-xs"
-            className="ml-auto shrink-0 text-muted-foreground"
+            className="ms-auto shrink-0 text-muted-foreground"
             aria-label={t("commentDeleteLabel", {
               defaultValue: "Delete comment by {name}",
               name: comment.authorName,
@@ -296,10 +296,10 @@ function CommentItem({ comment }: { comment: VoteComment }) {
           </Button>
         ) : null}
       </div>
-      <div className="mt-1 w-fit whitespace-pre-wrap pl-8 text-sm leading-relaxed">
+      <div className="mt-1 w-fit whitespace-pre-wrap ps-8 text-sm leading-relaxed">
         <TruncatedLinkify>{comment.content}</TruncatedLinkify>
       </div>
-      <div className="mt-2 pl-8 text-muted-foreground text-xs">
+      <div className="mt-2 ps-8 text-muted-foreground text-xs">
         <RelativeTime value={comment.createdAt} />
       </div>
     </li>
