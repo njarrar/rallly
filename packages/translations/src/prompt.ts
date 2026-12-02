@@ -24,6 +24,7 @@ export type TranslationItem = {
 };
 
 export const languageNames: Record<string, string> = {
+  ar: "Arabic (Modern Standard Arabic)",
   cs: "Czech",
   da: "Danish",
   de: "German",
